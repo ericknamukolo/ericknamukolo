@@ -1,15 +1,15 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:6C63FF&height=180&section=header&text=Erick%20Namukolo&fontSize=48&fontColor=ffffff&fontAlignY=32&desc=Software%20Engineer%20%E2%80%A2%20Lusaka,%20Zambia&descSize=16&descAlignY=52" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:6C63FF&height=180&section=header&text=Erick%20Namukolo&fontSize=48&fontColor=ffffff&fontAlignY=32&desc=Full-Stack%20Engineer%20%E2%80%A2%20Lusaka,%20Zambia&descSize=16&descAlignY=52" width="100%" />
 
 <a href="https://ericknamukolo.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=0E75B6&center=true&vCenter=true&width=520&lines=Flutter+%26+Dart+Developer;Next.js+%2B+TypeScript+Engineer;Firebase+%26+Cloud+Enthusiast;I+build+products+people+actually+use" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=0E75B6&center=true&vCenter=true&width=560&lines=Full-Stack+Engineer;Next.js+%2B+Laravel+%2B+TypeScript;Flutter+for+Android+%26+iOS;Realtime+apps+on+Cloudflare;I+build+products+people+actually+use" alt="Typing SVG" />
 </a>
 
 <br/>
 
 <a href="https://ericknamukolo.com"><img src="https://img.shields.io/badge/Portfolio-ericknamukolo.com-0e75b6?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
-<a href="https://linkedin.com/in/erick-namukolo-097a44165/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/ericknamukolo"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://dribbble.com/erickmndev"><img src="https://img.shields.io/badge/Dribbble-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white" alt="Dribbble" /></a>
 <a href="mailto:erickmndev@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
@@ -24,23 +24,24 @@
 
 ## 👨‍💻 About Me
 
-```dart
-class Erick extends SoftwareEngineer {
-  final String location = 'Lusaka, Zambia 🇿🇲';
-  final List<String> focus = ['Mobile', 'Web', 'Cloud'];
-  final List<String> stack = ['Flutter', 'Next.js', 'Firebase'];
-
-  @override
-  String get currentlyBuilding => 'Pocket Shop';
-
-  @override
-  bool get isLearning => true; // always
-}
+```ts
+const erick: Engineer = {
+  role: 'Full-Stack Engineer',
+  location: 'Lusaka, Zambia 🇿🇲',
+  frontend: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS'],
+  backend: ['Laravel', 'Payload CMS', 'Firebase', 'Supabase'],
+  data: ['PostgreSQL', 'MySQL', 'Redis'],
+  mobile: ['Flutter', 'Dart'],
+  infra: ['Docker', 'Cloudflare Workers', 'DigitalOcean'],
+  currentlyBuilding: 'Hurdle',
+  isLearning: true, // always
+};
 ```
 
-- 🚀 Currently building **[Pocket Shop](https://pocketshop.cc)**
-- 🌱 Levelling up on **React & system design**
-- 💬 Ask me about **Flutter, Dart, Next.js, React, Firebase, TypeScript**
+- 🚀 Currently building **[Hurdle](https://playhurdle.com)**, realtime party games where one screen hosts and everyone plays from their phone
+- 🏢 Full-Stack Engineer at **Pynch Technology** and Frontend Developer at **EMU Technologies**
+- 🌱 Levelling up on **system design and distributed systems**
+- 💬 Ask me about **Next.js, React, Laravel, TypeScript, Flutter, Firebase and Cloudflare Workers**
 - 📫 Reach me at **erickmndev@gmail.com**
 - ⚡ Fun fact: I genuinely love shipping code
 
@@ -50,17 +51,21 @@ class Erick extends SoftwareEngineer {
 
 <div align="center">
 
-**Languages & Frameworks**
+**Frontend**
 
-<img src="https://skillicons.dev/icons?i=dart,flutter,ts,js,react,nextjs,nodejs,html,css,tailwind&theme=dark" alt="Languages and frameworks" />
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,astro,html,css&theme=dark" alt="Frontend" />
 
-**Backend, Cloud & Data**
+**Backend & Data**
 
-<img src="https://skillicons.dev/icons?i=firebase,vercel,sqlite,mysql,supabase&theme=dark" alt="Backend and cloud" />
+<img src="https://skillicons.dev/icons?i=php,laravel,firebase,supabase,postgres,mysql,redis&theme=dark" alt="Backend and data" />
 
-**Tools & Design**
+**Mobile**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,postman,figma&theme=dark" alt="Tools and design" />
+<img src="https://skillicons.dev/icons?i=flutter,dart&theme=dark" alt="Mobile" />
+
+**Cloud, DevOps & Tools**
+
+<img src="https://skillicons.dev/icons?i=docker,cloudflare,vercel,githubactions,git,github,vscode,postman,figma&theme=dark" alt="Cloud, DevOps and tools" />
 
 </div>
 
@@ -72,7 +77,9 @@ class Erick extends SoftwareEngineer {
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| **[Pocket Shop](https://pocketshop.cc)** | E-commerce platform built for the Zambian market | `Flutter` `Firebase` |
+| **[Hurdle](https://playhurdle.com)** | Party games for the whole room: one screen hosts, phones are the controllers, synced in realtime | `Next.js` `TypeScript` `Firebase` `Cloudflare Workers` `Flutter` |
+| **[Zambia Jobs Today](https://zambiajobstoday.com)** | Job board connecting Zambian job seekers and employers | `Next.js` `Firebase` `Algolia` |
+| **[Pulse](https://github.com/ericknamukolo/pulse)** | Open-source mobile dashboard for Umami Analytics | `Flutter` `Dart` |
 | **[Portfolio](https://ericknamukolo.com)** | Personal site showcasing all my work | `Next.js` `TypeScript` |
 
 </div>
